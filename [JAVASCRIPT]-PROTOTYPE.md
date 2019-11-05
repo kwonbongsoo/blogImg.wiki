@@ -101,3 +101,24 @@
 ![](https://github.com/kwonbongsoo/blogImg/blob/master/proto/10.PNG)
 <br>
 힙메모리를 약 2MB를 사용하였습니다. 당연한 결과지만 공통된 배열을 prototype 객체를 통하여 참조하여 사용하기 때문에 훨씬 적은 메모리로 생성할 수 있습니다.
+
+
+# 프로토타입 객체 코드를 같이 그려보자.
+- ㄱㄱ
+```
+function Person () {};
+var bong = new Person();
+
+Person.prototype.city = 'Seoul';
+
+var wanzargen = new Person();
+
+Person.prototype = {
+   country: 'korea'
+};
+
+var seongmin = new Person();
+
+```
+
+위의 코드를 같이 그려보자 나도 머릿속으로만 생각 해놓음.
